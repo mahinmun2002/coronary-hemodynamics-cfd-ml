@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Please cite the published journal article below."
+title: "A CFD-machine learning approach to coronary hemodynamic prediction under pathological blood rheology and complex vascular conditions"
+authors:
+  - given-names: "Arup"
+    family-names: "Das"
+  - given-names: "Syeda Tanjila"
+    family-names: "Sarwar"
+  - given-names: "Mahin"
+    family-names: "Muntasim"
+  - given-names: "Md. Sifat"
+    family-names: "Khan"
+  - given-names: "Suvro"
+    family-names: "Bhowmick"
+  - given-names: "Md. Maruful Islam"
+    family-names: "Arnob"
+  - given-names: "Mohammad Rejaul"
+    family-names: "Haque"
+doi: "10.1016/j.simpat.2026.103346"
+year: 2026
+url: "https://doi.org/10.1016/j.simpat.2026.103346"
